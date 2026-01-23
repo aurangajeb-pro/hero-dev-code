@@ -1,29 +1,91 @@
-
-.open-sans-<uniquifier> {
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.font-open-sans {
   font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
-  font-variation-settings:
-    "wdth" 100;
+  
 }
-.banner{
-    max-width: 1600px;
-    background-color: #FFF8F3;
+header{
+   background-color: #FFF8F3;
+   background: url("../images/developer.png"),url('../images/header_bg.png'),#FFF8F3;
+   background-position: top left,bottom right;
+   background-repeat: no-repeat;  
+   padding-top: 50px;
+   border: 1px solid black;
 }
-.banner .banner-nav{
-    display: flex;
-    justify-content: space-around;
+nav{
+  width: 71%;
+  max-width: 1140px;
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  border: 1px solid red;
+  margin: 0 auto;
+}
+.logo h2{
+  font-size: 45px;
+  font-weight: 900px;
 
 }
-.banner-nav ul{
-    display: flex;
-    list-style-type: none;
-    gap: 51px;
-    
+.orange-color{
+  color:#FD6E0A;
 }
-.banner-nav h4{
-    max-width: 121px;
-    font-size: 20px;
-    color: #474747;
+nav .menu{
+  display: flex;
+  list-style: none;
+  gap: 51px;
+  border: 1px solid red;
+  align-items: center;
+}
+nav .menu a{
+color: #474747;
+font-size: 20px;
+text-decoration: none;
+}
+.btn{
+  border-radius: 5;
+  border: none;
+  background-color: #FD6E0A;
+  color: white;
+  font-size:20px;
+  font-weight: 700px;
+  padding: 18px 35px;
+}
+#banner{
+  border: 1px solid green;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 46px 38px 0px 238px;
+
+}
+#banner .banner-content{
+  max-width: 585px;
+}
+#banner .banner-content h2{
+  border: 1 px solid blue;
+  color:#474747;
+  font-size: 45px;
+  font-weight: 600px;
+  margin-bottom: 5px;
+
+}
+#banner .banner-content h1{
+  color: #181818;
+  font-size: 85px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+#banner .banner-content p{
+  color:#757575;
+  font-size: 18px;
+  line-height: 30px;
+  margin-bottom: 30px;
+}
+#banner .banner-image{
+  max-width: 584px;
+  vertical-align: middle;
 }
